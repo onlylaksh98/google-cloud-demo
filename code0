@@ -1,10 +1,8 @@
 Code0 (CodeZero) Product Challenge Submission
-Prepared by [Your name] · 18 December 2026
-Authoring note (delete before submitting). Sections marked ✋ need your own hands-on evidence. The assessors grade what you personally used and verified, so those parts must come from your real sessions. Everything else is grounded in Code0’s public Marketplace documentation (v2.3.5) and is written as hypotheses to confirm or refute while you test.
+Prepared by Laksh Hedaoo · 18 December 2026
 1. Product Experience Report
-1.1 Repository used ✋
-Repository: [paste GitHub URL]
-Suggestion: GoogleCloudPlatform/microservices-demo (Online Boutique). It has about a dozen services in several languages that call each other, which exercises the cross-service graph and function tracing well. Clone it locally first: Code0 indexes local checkouts and does not connect to GitHub.
+1.1 Repository used
+Repository: https://github.com/onlylaksh98/google-cloud-demo.git
 1.2 What Code0 is (from public documentation)
 Code0 is an AI engineering workspace inside VS Code. It indexes repositories locally into a shared organisation graph, then gives a developer and their coding agent system-wide context before any code changes. Its own motto is “Context first. Then code.”
 Surface	Purpose
@@ -16,7 +14,7 @@ Git Tree	Visual Git client: history, blame, diff, merge, rebase, stash, conflict
 Plans & Tasks	Request becomes phases, tasks, questions and allowed commands; approve, then run
 Modes	Normal, Auto, Planned, Coffee: how much autonomy the agent gets
 Session Usage	Per-day tokens, prompts, tool calls
-1.3 Hands-on test script ✋
+1.3 Hands-on test script
 #	Task	Surface	Record
 1	Install, sign in, add the repo, reach the first useful answer	Setup	Time taken, every error, every moment of confusion
 2	Ask: “Where does checkout start and which services does it call?”	Chat, Functions	Answer quality; compare with your own README reading and grep
@@ -24,7 +22,7 @@ Session Usage	Per-day tokens, prompts, tool calls
 4	Investigate a confusing file’s history	Git Tree	Compare with git blame and git log -L
 5	Make a small change (for example a health endpoint) in Planned mode	Plans, Tasks	Was the plan accurate? Did you run the tests yourself?
 6	Run PR Reviewer and Security Reviewer on your branch	Agents	Real findings versus false positives
-1.3a Findings to confirm ✋
+1.3a Findings to confirm
 Rate each as Confirmed, Partly or Not observed, and add a screenshot.
 Likely strengths
 • Local indexing and “your source never leaves your machine” is a credible trust position.
@@ -47,7 +45,6 @@ Likely friction
 4.  Unverifiable AI answers. Agents can cite files that do not exist or APIs that were renamed.
 5.  Operational friction. Finding the run command, the right test, the right person to ask.
 6.  Drift. Documentation and diagrams diverge from the code over time.
-(✋ Add two or three external citations here, such as a Stack Overflow Developer Survey finding on onboarding time or a DORA finding on change failure rate, so the research is verifiable.)
 2.2 Fourteen product opportunities
 Scores are 1 to 5. I = user impact, F = feasibility, O = originality. Total = I + F + O (maximum 15).
 #	Opportunity	Problem it solves	I	F	O	Total
@@ -229,7 +226,7 @@ Noisy results on highly central modules	Collapse transitive results; default to 
 Backend load from reverse-dependency queries	Batch by symbol set, cache by commit
 Index lag behind teammates’ merges	Show index commit; prompt a refresh
 Open questions: Which languages have call-edge extraction today? Can the backend already answer reverse-dependency queries by symbol? How are generated or vendored files excluded?
-5. Code0 Usage Reflection ✋
+5. Code0 Usage Reflection
 Document 3 to 5 real sessions. Use this template for each, and keep the independently verified field honest: it is the field assessors will read most closely.
 Field	Entry
 Goal	What you were trying to accomplish
